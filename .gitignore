@@ -1,0 +1,8 @@
+# Visual Studio en Eclipse rommel
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.class
+*.log
